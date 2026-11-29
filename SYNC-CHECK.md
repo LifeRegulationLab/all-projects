@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 28 November 2026, 21:00.
+Stuart Houlihan. Run 29 November 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -34,6 +34,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/regulate-phase-48** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
+- **ward-rota #4** is a draft pull request; it should be marked ready for review.
 - **STATUS.md** has not been updated since changes reached GitHub in: content-engine, head-untangled-studio, pace, ward-rota.
 
 ## Every folder
@@ -85,10 +86,11 @@ Open pull requests:
 
 - cairn #1: docs: DPIA pack for the hosted service
 - headuntangled-site #1: Courses page, and show the email address
+- ward-rota #4: Add the single current list of rules (draft)
 
 On GitHub but not on the Mac:
 
-- ward-rota (last change 2026-11-28)
+- ward-rota (last change 2026-11-29)
 - picture-talk (last change 2026-11-05)
 - home-hub (last change 2026-11-02)
 - notion-alternative (last change 2026-10-17)
@@ -106,7 +108,7 @@ Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop
 
 Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
 
-- Downloads (28 Nov 18:22)
+- Downloads (28 Nov 22:30)
 
 ## Google Drive
 
