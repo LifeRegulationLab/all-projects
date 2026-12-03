@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 3 December 2026, 18:37.
+Stuart Houlihan. Run 3 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -35,7 +35,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
 - **ward-rota #4** is a draft pull request; it should be marked ready for review.
-- **STATUS.md** has not been updated since changes reached GitHub in: content-engine, head-untangled-studio, pace, ward-rota.
+- **STATUS.md** has not been updated since changes reached GitHub in: Casual-worker-rota, content-engine, head-untangled-studio, pace, ward-rota.
 
 ## Every folder
 
@@ -66,7 +66,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 29 Nov |
+| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 03 Dec |
 
 Notes:
 
@@ -90,6 +90,7 @@ Open pull requests:
 
 On GitHub but not on the Mac:
 
+- Casual-worker-rota (last change 2026-12-03)
 - ward-rota (last change 2026-12-02)
 - picture-talk (last change 2026-11-05)
 - home-hub (last change 2026-11-02)
@@ -108,7 +109,7 @@ Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop
 
 Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
 
-- Downloads (02 Dec 18:53)
+- Downloads (03 Dec 20:18)
 
 ## Google Drive
 
