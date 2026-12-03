@@ -26,6 +26,8 @@ Where each project stands (builds, TestFlight, open pull requests, next steps) i
 | [head-untangled-kit](https://github.com/LifeRegulationLab/head-untangled-kit) | The Head Untangled kit folder: rules, runbook and production material (Desktop/Projects/Head-Untangled). |
 | [head-untangled-studio](https://github.com/LifeRegulationLab/head-untangled-studio) | Head Untangled Studio (studio.headuntangled.com, Vercel): queues, makes and reviews Shorts, printables, workbooks, articles and posts. LRL HQ, Stuart's private hub (Personal, LRL and Head Untangled workspaces), is at `/hq`. |
 | [content-engine](https://github.com/LifeRegulationLab/content-engine) | Concept to product: research, script, narrate, animate and publish videos, workbooks and courses. |
+| [ward-rota](https://github.com/LifeRegulationLab/ward-rota) | Ward rota: clickable prototype of a ward rota app (staff phone view, manager rota view), to be rebuilt in Power Apps and SharePoint. Invented staff only. |
+| [casual-worker-rota](https://github.com/LifeRegulationLab/casual-worker-rota) | Casual worker rota: rostering and management of bank (casual) staff. Prototype first, then Power Apps and SharePoint like ward-rota. Empty so far; invented staff only. |
 | [claude-mods](https://github.com/LifeRegulationLab/claude-mods) | Claude Code mods: auto-model, background-board, clean-view, context-gauge, cost-meter, dashboard, morning-brief, production-tracker, usage-limits. |
 | [LifeRegulationLab](https://github.com/LifeRegulationLab/LifeRegulationLab) | GitHub org profile repo. |
 
