@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 3 December 2026, 21:00.
+Stuart Houlihan. Run 6 December 2026, 12:54.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -90,7 +90,7 @@ Open pull requests:
 
 On GitHub but not on the Mac:
 
-- Casual-worker-rota (last change 2026-12-03)
+- Casual-worker-rota (last change 2026-12-04)
 - ward-rota (last change 2026-12-02)
 - picture-talk (last change 2026-11-05)
 - home-hub (last change 2026-11-02)
@@ -109,7 +109,7 @@ Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop
 
 Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
 
-- Downloads (03 Dec 20:18)
+- Downloads (06 Dec 12:43)
 
 ## Google Drive
 
