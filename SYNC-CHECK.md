@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 7 December 2026, 21:00.
+Stuart Houlihan. Run 10 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -34,10 +34,9 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/regulate-phase-48** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
-- **managers-app- #3** is a draft pull request; it should be marked ready for review.
 - **all-projects #55** is a draft pull request; it should be marked ready for review.
 - **ward-rota #4** is a draft pull request; it should be marked ready for review.
-- **STATUS.md** has not been updated since changes reached GitHub in: Casual-worker-rota, content-engine, head-untangled-studio, managers-app-, pace, ward-rota.
+- **STATUS.md** has not been updated since changes reached GitHub in: Casual-worker-rota, content-engine, head-untangled-studio, managers-app, managers-app-, pace, ward-rota.
 
 ## Every folder
 
@@ -68,7 +67,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 06 Dec |
+| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 09 Dec |
 
 Notes:
 
@@ -89,11 +88,11 @@ Open pull requests:
 - all-projects #55: Add managers-app- to the project index (draft)
 - cairn #1: docs: DPIA pack for the hosted service
 - headuntangled-site #1: Courses page, and show the email address
-- managers-app- #3: The reviewed build pack for Power Apps, with a mock-up of every screen (draft)
 - ward-rota #4: Add the single current list of rules (draft)
 
 On GitHub but not on the Mac:
 
+- managers-app (last change 2026-12-12)
 - managers-app- (last change 2026-12-07)
 - ward-rota (last change 2026-12-06)
 - Casual-worker-rota (last change 2026-12-04)
@@ -114,15 +113,13 @@ Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop
 
 Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
 
-- Downloads (07 Dec 19:35)
+- Downloads (12 Dec 11:13)
 
 ## Google Drive
 
 Copied Desktop/Claude project files to Google Drive, My Drive/Mac backup (git folders, build output and the Tautenay and HSC folder left out).
 
-Changed in Google Drive in the last day, apart from the backup. If any of this belongs to a project, it should also be in that project's folder:
-
-- LRL Marketing Workforce (07 Dec 09:22)
+Nothing else changed in Google Drive in the last day.
 
 ## Cloudflare R2
 
