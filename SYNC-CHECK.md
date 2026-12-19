@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 18 December 2026, 21:00.
+Stuart Houlihan. Run 19 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -67,7 +67,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 17 Dec |
+| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 18 Dec |
 
 Notes:
 
@@ -111,7 +111,9 @@ On GitHub but not on the Mac:
 
 Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop; GitHub is the backup for project folders.
 
-Nothing changed in iCloud Drive in the last day.
+Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
+
+- Downloads (19 Dec 19:11)
 
 ## Google Drive
 
