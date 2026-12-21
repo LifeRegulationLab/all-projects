@@ -1,21 +1,40 @@
 # Sync check
 
-Stuart Houlihan. Run 20 December 2026, 21:00.
+Stuart Houlihan. Run 21 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
 ## Needs you
 
+- **Desktop/cairn** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/cairn.git/': Could not resolve host: github.com).
 - **Desktop/cairn** is on branch claude/loving-brahmagupta-6jwg45, which is already merged; GitHub's main is 1 commit newer.
-- **Desktop/Claude project files/Cairn/cairn-app** has 1 changed file not saved to GitHub, and is 5 commits behind GitHub.
-- **Desktop/Claude project files/desk-store** has 1 changed file not saved to GitHub, and is 13 commits behind GitHub.
+- **Desktop/Claude project files/Cairn/cairn-app** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/cairn.git/': Could not resolve host: github.com), and is 5 commits behind GitHub.
+- **Desktop/Claude project files/Cairn/cairn-app** has 1 changed file not saved to GitHub.
+- **Desktop/Claude project files/dashboards** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/dashboards.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/desk-store** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/desk.git/': Could not resolve host: github.com), and is 13 commits behind GitHub.
+- **Desktop/Claude project files/desk-store** has 1 changed file not saved to GitHub.
+- **Desktop/Claude project files/headuntangled-site** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/headuntangled-site.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/Ledger** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/Ledger.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/life-admin** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/life-admin/': Could not resolve host: github.com).
+- **Desktop/Claude project files/liferegulationlab-site** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/liferegulationlab-site.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/mull** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull/': Could not resolve host: github.com).
+- **Desktop/Claude project files/mull-watch-build** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/pace/pace** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/pace.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/Voice Studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/voice-studio/': Could not resolve host: github.com).
 - **Desktop/Claude project files/Voice Studio** has 1 commit not sent to GitHub.
 - **Desktop/Claude project files/Voice Studio** is 2 commits behind GitHub; not updated because it also has commits of its own.
-- **Desktop/Claude project files/whole-story/whole-story** has 2 changed files not saved to GitHub, and is 9 commits behind GitHub.
+- **Desktop/Claude project files/whole-story/whole-story** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/whole-story.git/': Could not resolve host: github.com), and is 9 commits behind GitHub.
+- **Desktop/Claude project files/whole-story/whole-story** has 2 changed files not saved to GitHub.
+- **Desktop/claude-mods** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/claude-mods.git/': Could not resolve host: github.com).
+- **Desktop/coaching-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/coaching-studio.git/': Could not resolve host: github.com).
 - **Desktop/coaching-studio** has 1 changed file not saved to GitHub.
 - **Desktop/coaching-studio** is on branch claude/project-thread-ni92pc, which is already merged; GitHub's main is 28 commits newer.
-- **Desktop/orbit** has 1 changed file not saved to GitHub, and is 1 commit behind GitHub.
-- **Desktop/Projects/Head-Untangled** has 11 changed files not saved to GitHub, and is 60 commits behind GitHub.
+- **Desktop/content-engine** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/content-engine.git/': Could not resolve host: github.com).
+- **Desktop/orbit** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/orbit.git/': Could not resolve host: github.com), and is 1 commit behind GitHub.
+- **Desktop/orbit** has 1 changed file not saved to GitHub.
+- **Desktop/pace** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/pace.git/': Could not resolve host: github.com).
+- **Desktop/Projects/Head-Untangled** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-kit.git/': Could not resolve host: github.com), and is 60 commits behind GitHub.
+- **Desktop/Projects/Head-Untangled** has 11 changed files not saved to GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit not sent to GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/brave-boyd-5bf849 that is not on GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/brave-goldberg-37b03d that is not on GitHub.
@@ -24,19 +43,25 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/optimistic-mcclintock-9fb039 that is not on GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/vigilant-greider-ca9fd3 that is not on GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/youthful-galileo-3a6029 that is not on GitHub.
-- **Desktop/Projects/head-untangled-studio** has 11 changed files not saved to GitHub, and is 45 commits behind GitHub.
+- **Desktop/Projects/head-untangled-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Could not resolve host: github.com), and is 45 commits behind GitHub.
+- **Desktop/Projects/head-untangled-studio** has 11 changed files not saved to GitHub.
+- **Desktop/Projects/head-untangled-studio-stage1** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Could not resolve host: github.com).
 - **Desktop/Projects/head-untangled-studio-stage1** has 1 changed file not saved to GitHub.
-- **Desktop/regulate** has 1 changed file not saved to GitHub, and is 6 commits behind GitHub.
+- **Desktop/regulate** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com), and is 6 commits behind GitHub.
+- **Desktop/regulate** has 1 changed file not saved to GitHub.
 - **Desktop/regulate** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate** is on branch testflight-49, which is already merged; GitHub's main is 93 commits newer.
+- **Desktop/regulate-phase-47** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-phase-47** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-47** is on branch claude/phase-47, which is already merged; GitHub's main is 107 commits newer.
+- **Desktop/regulate-phase-48** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-phase-48** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
+- **Desktop/regulate-testflight** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
-- **all-projects #55** is a draft pull request; it should be marked ready for review.
-- **ward-rota #4** is a draft pull request; it should be marked ready for review.
-- **STATUS.md** has not been updated since changes reached GitHub in: Casual-worker-rota, content-engine, head-untangled-studio, managers-app, managers-app-, pace, ward-rota.
+- **~/all-projects** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/all-projects.git/': Could not resolve host: github.com).
+- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/21 21:15:39 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/21 21:16:40 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/21 21:17:40 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/21 21:18:40 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
+- Bringing files down from Cloudflare R2 did not finish (2026/12/21 21:21:10 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
 
 ## Every folder
 
@@ -67,7 +92,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 19 Dec |
+| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 20 Dec |
 
 Notes:
 
@@ -83,48 +108,26 @@ Notes:
 
 ## GitHub
 
-Open pull requests:
-
-- all-projects #55: Add managers-app- to the project index (draft)
-- cairn #1: docs: DPIA pack for the hosted service
-- headuntangled-site #1: Courses page, and show the email address
-- ward-rota #4: Add the single current list of rules (draft)
-
-On GitHub but not on the Mac:
-
-- managers-app (last change 2026-12-12)
-- managers-app- (last change 2026-12-07)
-- ward-rota (last change 2026-12-06)
-- Casual-worker-rota (last change 2026-12-04)
-- picture-talk (last change 2026-11-05)
-- home-hub (last change 2026-11-02)
-- notion-alternative (last change 2026-10-17)
-- formulation-assistant (last change 2026-09-16)
-- regulate-v1-archive (last change 2026-04-24)
-- formulationassistant-site (last change 2026-04-05)
-- nd-vault (last change 2026-04-03)
-- FeedLab (last change 2026-03-19)
-- formulation-lab-support (last change 2026-03-13)
-- LifeRegulationLab (last change 2026-02-27)
+Could not list GitHub repos (check your internet connection or https://githubstatus.com).
 
 ## iCloud Drive
 
 Desktop and Documents sync is off, so iCloud does not hold a copy of the Desktop; GitHub is the backup for project folders.
 
-Changed in iCloud Drive in the last day. If any of this belongs to a project, it should also be in that project's folder:
-
-- Downloads (20 Dec 15:30)
+Nothing changed in iCloud Drive in the last day.
 
 ## Google Drive
 
 Copied Desktop/Claude project files to Google Drive, My Drive/Mac backup (git folders, build output and the Tautenay and HSC folder left out).
 
-Nothing else changed in Google Drive in the last day.
+Changed in Google Drive in the last day, apart from the backup. If any of this belongs to a project, it should also be in that project's folder:
+
+- LRL Marketing Workforce (21 Dec 08:46)
 
 ## Cloudflare R2
 
 Ledger backed up and its restore test passed.
 
-Copied Desktop/Projects/Head-Untangled and Desktop/Claude project files and Desktop/Channel pictures and Desktop/Projects to Cloudflare R2, bucket lrl-media (git folders, build output, parts, keys, anything waiting to be binned and anything Tautenay, HSC, QI or Structured Care left out).
+The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/21 21:15:39 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/21 21:16:40 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/21 21:17:40 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/21 21:18:40 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
 
-Brought anything cloud sessions saved (lrl-media/from-cloud) down to Desktop/From cloud.
+Bringing files down from Cloudflare R2 did not finish (2026/12/21 21:21:10 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
