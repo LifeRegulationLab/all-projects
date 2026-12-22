@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 21 December 2026, 21:00.
+Stuart Houlihan. Run 22 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -60,8 +60,9 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/regulate-testflight** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
 - **~/all-projects** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/all-projects.git/': Could not resolve host: github.com).
-- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/21 21:15:39 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/21 21:16:40 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/21 21:17:40 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/21 21:18:40 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
-- Bringing files down from Cloudflare R2 did not finish (2026/12/21 21:21:10 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
+- **~/all-projects** has 1 commit not sent to GitHub.
+- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/22 21:15:38 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/22 21:16:38 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/22 21:17:38 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/22 21:18:39 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
+- Bringing files down from Cloudflare R2 did not finish (2026/12/22 21:21:09 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
 
 ## Every folder
 
@@ -92,7 +93,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 20 Dec |
+| ~/all-projects | all-projects | main | 1 to send | 0 / 0 | 21 Dec |
 
 Notes:
 
@@ -120,14 +121,12 @@ Nothing changed in iCloud Drive in the last day.
 
 Copied Desktop/Claude project files to Google Drive, My Drive/Mac backup (git folders, build output and the Tautenay and HSC folder left out).
 
-Changed in Google Drive in the last day, apart from the backup. If any of this belongs to a project, it should also be in that project's folder:
-
-- LRL Marketing Workforce (21 Dec 08:46)
+Nothing else changed in Google Drive in the last day.
 
 ## Cloudflare R2
 
 Ledger backed up and its restore test passed.
 
-The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/21 21:15:39 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/21 21:16:40 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/21 21:17:40 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/21 21:18:40 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
+The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/22 21:15:38 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/22 21:16:38 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/22 21:17:38 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/22 21:18:39 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
 
-Bringing files down from Cloudflare R2 did not finish (2026/12/21 21:21:10 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
+Bringing files down from Cloudflare R2 did not finish (2026/12/22 21:21:09 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
