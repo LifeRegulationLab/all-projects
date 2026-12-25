@@ -1,39 +1,39 @@
 # Sync check
 
-Stuart Houlihan. Run 23 December 2026, 21:00.
+Stuart Houlihan. Run 24 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
 ## Needs you
 
-- **Desktop/cairn** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/cairn.git/': Resolving timed out after 920925 milliseconds).
+- **Desktop/cairn** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/cairn.git/': Could not resolve host: github.com).
 - **Desktop/cairn** is on branch claude/loving-brahmagupta-6jwg45, which is already merged; GitHub's main is 1 commit newer.
 - **Desktop/Claude project files/Cairn/cairn-app** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/cairn.git/': Could not resolve host: github.com), and is 5 commits behind GitHub.
 - **Desktop/Claude project files/Cairn/cairn-app** has 1 changed file not saved to GitHub.
-- **Desktop/Claude project files/dashboards** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/dashboards.git/': Resolving timed out after 903114 milliseconds).
-- **Desktop/Claude project files/desk-store** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/desk.git/': Resolving timed out after 412611 milliseconds), and is 13 commits behind GitHub.
+- **Desktop/Claude project files/dashboards** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/dashboards.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/desk-store** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/desk.git/': Could not resolve host: github.com), and is 13 commits behind GitHub.
 - **Desktop/Claude project files/desk-store** has 1 changed file not saved to GitHub.
 - **Desktop/Claude project files/headuntangled-site** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/headuntangled-site.git/': Could not resolve host: github.com).
-- **Desktop/Claude project files/Ledger** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/Ledger.git/': Resolving timed out after 300219 milliseconds).
+- **Desktop/Claude project files/Ledger** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/Ledger.git/': Could not resolve host: github.com).
 - **Desktop/Claude project files/life-admin** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/life-admin/': Could not resolve host: github.com).
-- **Desktop/Claude project files/liferegulationlab-site** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/liferegulationlab-site.git/': Resolving timed out after 311541 milliseconds).
-- **Desktop/Claude project files/mull** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull/': Could not resolve host: github.com).
-- **Desktop/Claude project files/mull-watch-build** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull.git/': Could not resolve host: github.com).
-- **Desktop/Claude project files/pace/pace** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/pace.git/': Could not resolve host: github.com).
+- **Desktop/Claude project files/liferegulationlab-site** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/liferegulationlab-site.git/': Resolving timed out after 417823 milliseconds).
+- **Desktop/Claude project files/mull** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull/': Resolving timed out after 300128 milliseconds).
+- **Desktop/Claude project files/mull-watch-build** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/mull.git/': Resolving timed out after 426292 milliseconds).
+- **Desktop/Claude project files/pace/pace** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/pace.git/': Resolving timed out after 300016 milliseconds).
 - **Desktop/Claude project files/Voice Studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/voice-studio/': Could not resolve host: github.com).
 - **Desktop/Claude project files/Voice Studio** has 1 commit not sent to GitHub.
 - **Desktop/Claude project files/Voice Studio** is 2 commits behind GitHub; not updated because it also has commits of its own.
-- **Desktop/Claude project files/whole-story/whole-story** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/whole-story.git/': Resolving timed out after 300257 milliseconds), and is 9 commits behind GitHub.
+- **Desktop/Claude project files/whole-story/whole-story** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/whole-story.git/': Resolving timed out after 468109 milliseconds), and is 9 commits behind GitHub.
 - **Desktop/Claude project files/whole-story/whole-story** has 2 changed files not saved to GitHub.
-- **Desktop/claude-mods** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/claude-mods.git/': Resolving timed out after 553833 milliseconds).
-- **Desktop/coaching-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/coaching-studio.git/': Could not resolve host: github.com).
+- **Desktop/claude-mods** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/claude-mods.git/': Resolving timed out after 300101 milliseconds).
+- **Desktop/coaching-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/coaching-studio.git/': Resolving timed out after 367907 milliseconds).
 - **Desktop/coaching-studio** has 1 changed file not saved to GitHub.
 - **Desktop/coaching-studio** is on branch claude/project-thread-ni92pc, which is already merged; GitHub's main is 28 commits newer.
 - **Desktop/content-engine** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/content-engine.git/': Could not resolve host: github.com).
-- **Desktop/orbit** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/orbit.git/': Could not resolve host: github.com), and is 1 commit behind GitHub.
+- **Desktop/orbit** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/orbit.git/': Resolving timed out after 384521 milliseconds), and is 1 commit behind GitHub.
 - **Desktop/orbit** has 1 changed file not saved to GitHub.
 - **Desktop/pace** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/pace.git/': Could not resolve host: github.com).
-- **Desktop/Projects/Head-Untangled** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-kit.git/': Could not resolve host: github.com), and is 60 commits behind GitHub.
+- **Desktop/Projects/Head-Untangled** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-kit.git/': Resolving timed out after 334038 milliseconds), and is 60 commits behind GitHub.
 - **Desktop/Projects/Head-Untangled** has 11 changed files not saved to GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit not sent to GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/brave-boyd-5bf849 that is not on GitHub.
@@ -43,26 +43,26 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/optimistic-mcclintock-9fb039 that is not on GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/vigilant-greider-ca9fd3 that is not on GitHub.
 - **Desktop/Projects/Head-Untangled** has 1 commit on branch claude/youthful-galileo-3a6029 that is not on GitHub.
-- **Desktop/Projects/head-untangled-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Could not resolve host: github.com), and is 45 commits behind GitHub.
+- **Desktop/Projects/head-untangled-studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Resolving timed out after 353330 milliseconds), and is 45 commits behind GitHub.
 - **Desktop/Projects/head-untangled-studio** has 11 changed files not saved to GitHub.
-- **Desktop/Projects/head-untangled-studio-stage1** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Could not resolve host: github.com).
+- **Desktop/Projects/head-untangled-studio-stage1** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/head-untangled-studio.git/': Resolving timed out after 379071 milliseconds).
 - **Desktop/Projects/head-untangled-studio-stage1** has 1 changed file not saved to GitHub.
-- **Desktop/regulate** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com), and is 6 commits behind GitHub.
+- **Desktop/regulate** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Resolving timed out after 372778 milliseconds), and is 6 commits behind GitHub.
 - **Desktop/regulate** has 1 changed file not saved to GitHub.
 - **Desktop/regulate** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate** is on branch testflight-49, which is already merged; GitHub's main is 93 commits newer.
 - **Desktop/regulate-phase-47** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-phase-47** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-47** is on branch claude/phase-47, which is already merged; GitHub's main is 107 commits newer.
-- **Desktop/regulate-phase-48** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
+- **Desktop/regulate-phase-48** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Resolving timed out after 375435 milliseconds).
 - **Desktop/regulate-phase-48** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
 - **Desktop/regulate-testflight** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/regulate.git/': Could not resolve host: github.com).
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
-- **~/all-projects** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/all-projects.git/': Could not resolve host: github.com).
-- **~/all-projects** has 2 commits not sent to GitHub.
-- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/23 23:30:43 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/23 23:41:24 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/23 23:47:13 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/23 23:53:00 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
-- Bringing files down from Cloudflare R2 did not finish (2026/12/24 00:24:07 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
+- **~/all-projects** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/all-projects.git/': Resolving timed out after 410582 milliseconds).
+- **~/all-projects** has 3 commits not sent to GitHub.
+- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/24 23:30:31 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/24 23:32:46 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/24 23:50:10 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/25 00:06:45 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
+- Bringing files down from Cloudflare R2 did not finish (2026/12/25 00:22:26 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
 
 ## Every folder
 
@@ -93,7 +93,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | 2 to send | 0 / 0 | 22 Dec |
+| ~/all-projects | all-projects | main | 3 to send | 0 / 0 | 24 Dec |
 
 Notes:
 
@@ -127,6 +127,6 @@ Nothing else changed in Google Drive in the last day.
 
 Ledger backed up and its restore test passed.
 
-The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/23 23:30:43 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/23 23:41:24 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/23 23:47:13 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/23 23:53:00 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
+The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/24 23:30:31 CRITICAL: Failed to create file system for "r2:lrl-media/Head-Untangled": is a file not a directory); Desktop/Claude project files (2026/12/24 23:32:46 CRITICAL: Failed to create file system for "r2:lrl-media/Claude project files": is a file not a directory); Desktop/Channel pictures (2026/12/24 23:50:10 CRITICAL: Failed to create file system for "r2:lrl-media/Channel pictures": is a file not a directory); Desktop/Projects (2026/12/25 00:06:45 CRITICAL: Failed to create file system for "r2:lrl-media/Projects": is a file not a directory).
 
-Bringing files down from Cloudflare R2 did not finish (2026/12/24 00:24:07 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
+Bringing files down from Cloudflare R2 did not finish (2026/12/25 00:22:26 ERROR : Attempt 3/3 failed with 1 errors and: operation error S3: HeadObject, https response error StatusCode: 0, RequestID: , HostID: , request send failed, Head "https://f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com/lrl-media/from-cloud": dial tcp: lookup f2cfbb766c5fb6d194daf90d0b84842e.r2.cloudflarestorage.com: no such host).
