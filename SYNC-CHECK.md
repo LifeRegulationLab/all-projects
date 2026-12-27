@@ -1,6 +1,6 @@
 # Sync check
 
-Stuart Houlihan. Run 25 December 2026, 21:00.
+Stuart Houlihan. Run 26 December 2026, 21:00.
 
 Each evening the Mac compares every project folder with GitHub, brings a folder up to date when that is safe, and writes this page. It never deletes, merges or sends code. [STATUS.md](STATUS.md) is the longer account of where each app stands, last updated 23 October 2026, 19:45 (Guernsey).
 
@@ -9,10 +9,10 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/cairn** is on branch claude/loving-brahmagupta-6jwg45, which is already merged; GitHub's main is 1 commit newer.
 - **Desktop/Claude project files/Cairn/cairn-app** has 1 changed file not saved to GitHub, and is 5 commits behind GitHub.
 - **Desktop/Claude project files/desk-store** has 1 changed file not saved to GitHub, and is 13 commits behind GitHub.
+- **Desktop/Claude project files/Voice Studio** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/voice-studio/': Connection timed out after 791861 milliseconds).
 - **Desktop/Claude project files/Voice Studio** has 1 commit not sent to GitHub.
 - **Desktop/Claude project files/Voice Studio** is 2 commits behind GitHub; not updated because it also has commits of its own.
 - **Desktop/Claude project files/whole-story/whole-story** has 2 changed files not saved to GitHub, and is 9 commits behind GitHub.
-- **Desktop/claude-mods** could not reach GitHub (fatal: unable to access 'https://github.com/LifeRegulationLab/claude-mods.git/': Connection timed out after 420629 milliseconds).
 - **Desktop/coaching-studio** has 1 changed file not saved to GitHub.
 - **Desktop/coaching-studio** is on branch claude/project-thread-ni92pc, which is already merged; GitHub's main is 28 commits newer.
 - **Desktop/orbit** has 1 changed file not saved to GitHub, and is 1 commit behind GitHub.
@@ -35,10 +35,9 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 - **Desktop/regulate-phase-48** has 1 commit on branch reset-merge-check that is not on GitHub.
 - **Desktop/regulate-phase-48** is on branch claude/phase-48, which is already merged; GitHub's main is 101 commits newer.
 - **Desktop/regulate-testflight** has 1 changed file not saved to GitHub.
-- **~/all-projects** has 4 commits not sent to GitHub.
 - **all-projects #55** is a draft pull request; it should be marked ready for review.
 - **ward-rota #4** is a draft pull request; it should be marked ready for review.
-- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/26 02:32:44 ERROR : Attempt 3/3 failed with 33 errors and: operation error S3: HeadObject, https response error StatusCode: 403, RequestID: , HostID: , api error Forbidden: Forbidden).
+- The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/27 02:38:23 ERROR : Attempt 3/3 failed with 12 errors and: operation error S3: HeadObject, https response error StatusCode: 403, RequestID: , HostID: , api error Forbidden: Forbidden).
 - **STATUS.md** has not been updated since changes reached GitHub in: Casual-worker-rota, content-engine, head-untangled-studio, managers-app, managers-app-, pace, ward-rota.
 
 ## Every folder
@@ -70,7 +69,7 @@ Each evening the Mac compares every project folder with GitHub, brings a folder 
 | Desktop/regulate-phase-47 | regulate | claude/phase-47 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-phase-48 | regulate | claude/phase-48 | level with GitHub | 0 / 0 | 05 Nov |
 | Desktop/regulate-testflight | regulate | HEAD | fixed copy, not on a branch | 1 / 2 | 24 Oct |
-| ~/all-projects | all-projects | main | 4 to send | 0 / 0 | 25 Dec |
+| ~/all-projects | all-projects | main | level with GitHub | 0 / 0 | 26 Dec |
 
 Notes:
 
@@ -126,6 +125,6 @@ Nothing else changed in Google Drive in the last day.
 
 Ledger backed up and its restore test passed.
 
-The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/26 02:32:44 ERROR : Attempt 3/3 failed with 33 errors and: operation error S3: HeadObject, https response error StatusCode: 403, RequestID: , HostID: , api error Forbidden: Forbidden).
+The copy to Cloudflare R2 did not finish for: Desktop/Projects/Head-Untangled (2026/12/27 02:38:23 ERROR : Attempt 3/3 failed with 12 errors and: operation error S3: HeadObject, https response error StatusCode: 403, RequestID: , HostID: , api error Forbidden: Forbidden).
 
 Brought anything cloud sessions saved (lrl-media/from-cloud) down to Desktop/From cloud.
