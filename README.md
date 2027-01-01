@@ -28,6 +28,7 @@ Where each project stands (builds, TestFlight, open pull requests, next steps) i
 | [content-engine](https://github.com/LifeRegulationLab/content-engine) | Concept to product: research, script, narrate, animate and publish videos, workbooks and courses. |
 | [ward-rota](https://github.com/LifeRegulationLab/ward-rota) | Ward rota: clickable prototype of a ward rota app (staff phone view, manager rota view), to be rebuilt in Power Apps and SharePoint. Invented staff only. |
 | [casual-worker-rota](https://github.com/LifeRegulationLab/casual-worker-rota) | Casual worker rota: rostering and management of bank (casual) staff. Prototype first, then Power Apps and SharePoint like ward-rota. Empty so far; invented staff only. |
+| [managers-app-](https://github.com/LifeRegulationLab/managers-app-) | Manager's app: one place for the dates and tasks a ward manager chases (supervision, training, absence, actions, monthly report). Clickable prototype built and on `main`. Build pack for Power Apps and Microsoft Lists written, with a mock-up of every screen (`docs/build-pack`); none of it has been run in Power Apps yet. Invented staff only. |
 | [claude-mods](https://github.com/LifeRegulationLab/claude-mods) | Claude Code mods: auto-model, background-board, clean-view, context-gauge, cost-meter, dashboard, morning-brief, production-tracker, usage-limits. |
 | [LifeRegulationLab](https://github.com/LifeRegulationLab/LifeRegulationLab) | GitHub org profile repo. |
 
